@@ -2,16 +2,19 @@
 
 ![封面](封面.png)
 
-## 获取地址
+## 1. 获取地址
 
 https://github.com/hzg0601/LLM-Algorithm-Stack_Training-and-Inferring
 
-## 简介
+## 2. 目录
+
+![目录](大语言模型技术栈：训练与推理.png)
+
+## 3. 简介
 
 全书共分为六章，其中：
 
 第一章为预备知识，主要包括脑与神经科学基础、深度学习基础、NVIDIA GPU与CUDA入门等小节。脑与神经科学基础旨在为现代深度学习框架的发展提供直观类比，也为我们解读人工神经网络的功能和局限性奠定关键视角。深度学习基础旨在帮助读者快速回忆或入门深度学习的关键组件。NVIDIA GPU与CUDA入门小节则有助于我们理解为何特定的训练与推理优化必不可少。
-
 
 第二章为NLP和LLM基础，包括NLP基础、注意力机制与Transformer、Transformer变体与替代方案、MoE、若干经典LLM的结构等小节，其中NLP基础小节主要目标是为读者介绍NLP的发展历程与关键目标，注意力机制与Transformer小节则是为读者介绍标准Transformer这一现代NLP的最重要技术基础，Transformer变体与替代方案则力求为读者介绍LLM未来的可能发展方向，MoE小节则是为读者介绍MoE这一当前LLM的主流架构，若干经典LLM的结构设计小节则旨在以实例的方式介绍当前LLM主要设计选择。
 
@@ -23,7 +26,7 @@ https://github.com/hzg0601/LLM-Algorithm-Stack_Training-and-Inferring
 
 第六章为服务系统相关的LLM推理优化，主要包括单节点的服务系统优化和多节点的服务系统优化两个小节，单节点围绕Batching优化、KVCache优化、前缀缓存展开，同时针对MoE模型提出HybridMoE的GPU-CPU异构调度方案，并通过张量并行、流水线并行等推理并行技术突破单设备限制。多节点则聚焦PD分离、AF分离，以及面向MoE的异构GPU调度。
 
-## 致谢
+## 4. 致谢
 
 本书部分章节由Qwen、DeepSeek、Gemini、VS Code、Antigravity、NotebookLM、UniFuncs等LLM模型及产品翻译或整理，感谢以上模型或产品的开发团队。
 
@@ -31,9 +34,8 @@ https://github.com/hzg0601/LLM-Algorithm-Stack_Training-and-Inferring
 
 如发现本书中任何内容有误、有遗漏，请及时联系作者，作者邮箱：hzg0601@gmail.com，不胜感激。
 
-## 声明
+## 5. 声明
 
 本书直接引用或翻译的论文、网络资源、书籍、博客、图片、视频等，如涉及侵权，请联系作者删除。
 
 本书内容由作者学习整理所得，不能完全保证完整性与正确性，如与读者的认知有冲突，可致信探讨；或者，不必怀疑，以你为准。
-
